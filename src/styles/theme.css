@@ -1,0 +1,37 @@
+:root {
+  /* Zuri brand palette */
+  --zuri-navy: #092A46;
+  --zuri-blue: #123B63;
+  --zuri-blue-mid: #28618D;
+  --zuri-ice: #A8DDF5;
+  --zuri-ice-soft: #EAF7FD;
+  --zuri-orange: #FF914D;
+  --zuri-orange-dark: #E97835;
+  --zuri-white: #FFFFFF;
+
+  /* Semantic tokens */
+  --color-primary: var(--zuri-blue);
+  --color-primary-dark: var(--zuri-navy);
+  --color-ice-blue: var(--zuri-ice);
+  --color-sky-mist: var(--zuri-ice-soft);
+  --color-orange: var(--zuri-orange);
+  --color-white: var(--zuri-white);
+  --color-text-primary: var(--zuri-blue);
+  --color-text-secondary: #64748B;
+  --color-background: #FFFFFF;
+  --color-background-soft: #F5FAFD;
+
+  /* Typography */
+  --font-heading: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Shape and elevation */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 999px;
+  --shadow-card: 0 8px 30px rgba(18, 59, 99, 0.08);
+  --shadow-floating: 0 18px 55px rgba(9, 42, 70, 0.16);
+  --container-width: 1280px;
+}
