@@ -3,7 +3,7 @@ import { Camera, ChevronLeft, ChevronRight, X } from 'lucide-react'
 
 const galleryImages = Array.from({ length: 9 }, (_, index) => ({
   id: index + 1,
-  src: `/images/gallery/gallery-${String(index + 1).padStart(2, '0')}.webp`,
+  src: `${import.meta.env.BASE_URL}images/gallery/gallery-${String(index + 1).padStart(2, '0')}.webp`,
   alt: `Zuri Travel Community trip photograph ${index + 1}`,
 }))
 
