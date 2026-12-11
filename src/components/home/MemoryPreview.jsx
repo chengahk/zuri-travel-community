@@ -1,10 +1,12 @@
 import { Link } from 'react-router-dom'
 import { ArrowUpRight, Camera } from 'lucide-react'
 
+const BASE_URL = import.meta.env.BASE_URL
+
 const photos = [
-  '/images/gallery/gallery-02.webp',
-  '/images/gallery/gallery-05.webp',
-  '/images/gallery/gallery-08.webp',
+  `${BASE_URL}images/gallery/gallery-02.webp`,
+  `${BASE_URL}images/gallery/gallery-05.webp`,
+  `${BASE_URL}images/gallery/gallery-08.webp`,
 ]
 
 function MemoryPreview() {
