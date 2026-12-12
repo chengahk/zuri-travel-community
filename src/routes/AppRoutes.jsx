@@ -49,7 +49,7 @@ function ScrollToTop() {
 
 function AppRoutes() {
   return (
-    <BrowserRouter basename="/zuri-travel-community">
+    <HashRouter basename="/zuri-travel-community">
       <ScrollToTop />
 
       <Routes>
@@ -102,7 +102,7 @@ function AppRoutes() {
         </Route>
 
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   )
 }
 
