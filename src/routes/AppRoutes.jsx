@@ -1,4 +1,3 @@
-```jsx
 import {
   HashRouter,
   Routes,
@@ -108,4 +107,3 @@ function AppRoutes() {
 }
 
 export default AppRoutes
-```
