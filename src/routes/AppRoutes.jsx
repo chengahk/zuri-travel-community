@@ -49,7 +49,7 @@ function ScrollToTop() {
 
 function AppRoutes() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/zuri-travel-community">
       <ScrollToTop />
 
       <Routes>
@@ -71,6 +71,8 @@ function AppRoutes() {
             path="/destinations/:slug"
             element={<DestinationDetails />}
           />
+
+          {/* NOT FOUND */}
           <Route path="*" element={<NotFound />} />
         </Route>
 
@@ -88,8 +90,15 @@ function AppRoutes() {
 
         {/* PROTECTED ADMIN ROUTES */}
         <Route element={<RequireAdmin />}>
-          <Route path="/admin/dashboard" element={<AdminDashboard />} />
-          <Route path="/admin/adventures" element={<AdventuresManagement />} />
+          <Route
+            path="/admin/dashboard"
+            element={<AdminDashboard />}
+          />
+
+          <Route
+            path="/admin/adventures"
+            element={<AdventuresManagement />}
+          />
         </Route>
 
       </Routes>
