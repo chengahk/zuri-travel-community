@@ -1,3 +1,4 @@
+```jsx
 import {
   HashRouter,
   Routes,
@@ -49,7 +50,7 @@ function ScrollToTop() {
 
 function AppRoutes() {
   return (
-    <HashRouter basename="/zuri-travel-community">
+    <HashRouter>
       <ScrollToTop />
 
       <Routes>
@@ -107,3 +108,4 @@ function AppRoutes() {
 }
 
 export default AppRoutes
+```
